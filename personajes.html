@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="estilos.css">
+  <title>Personajes: The Office</title>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div>
+        <img src="img/TheOffice.png" alt="The Office Logo" id="logo">
+        <ul class="bar">
+          <li><a id="boton_nav" href="index.html">Home</a></li>
+          <li><a id="boton_nav" href="personajes.html">Personajes</a></li>
+          <li><a id="boton_nav" href="episodios.html">Episodios</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1 id="main_tittle">Conocé a los protagonistas</h1>
+
+    <ul class="guia">
+      <li><a href="#Michael">Michael Scott</a></li>
+      <li><a href="#Dwight">Dwight Schrute</a></li>
+      <li><a href="#Jim">Jim Halpert y Pam Beesly</a></li>
+    </ul>
+
+    <section class="ficha" id="Michael">
+      <img src="img/Michael.jpg" alt="Michael Scott" class="ficha__img">
+      <div class="ficha__texto">
+        <h2>Michael Scott</h2>
+        <p>Michael Scott es el excéntrico y a veces torpe gerente regional de Dunder Mifflin en Scranton. Es famoso por su sentido del humor inapropiado, sus intentos de caer bien a todos y su combinación de ingenuidad con momentos emotivos. Mezcla drama, situaciones absurdas y ternura en su manera única de liderar.</p>
+      </div>
+    </section>
+
+    <section class="ficha" id="Dwight">
+      <img src="img/Dwight.jpg" alt="Dwight Schrute" class="ficha__img">
+      <div class="ficha__texto">
+        <h2>Dwight Schrute</h2>
+        <p>Dwight es el ambicioso y peculiar vendedor, fan de las reglas y de la seguridad. Su extrema seriedad, su competitividad desmedida y la enemistad con Jim lo ponen en situaciones cómicas e inesperadas.</p>
+      </div>
+    </section>
+
+    <section class="ficha" id="Jim">
+      <img src="img/Jim_and_Pam.jpg" alt="Jim Halpert y Pam Beesly" class="ficha__img">
+      <div class="ficha__texto">
+        <h2>Jim Halpert y Pam Beesly</h2>
+        <p>Jim es divertido y sarcástico; Pam, dulce y observadora. La química entre ambos crece entre bromas a Dwight, miradas cómplices y pequeños gestos que los hacen inolvidables.</p>
+      </div>
+    </section>
+
+    <hr>
+
+    <section class="comentarios">
+      <h2>¿Quiénes son tus personajes favoritos?</h2>
+      <p>Contanos cuál es tu personaje favorito y a quién odiás</p>
+
+      <form action="/action_page.php" method="post">
+        <label for="opinion">Tu opinión</label>
+        <textarea id="opinion" name="message" rows="9" placeholder="Escribí acá..." required></textarea>
+        <br>
+        <input type="submit" value="Enviar">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Muchas gracias por visitar mi primer sitio web. <br> Facundo Naccachian, 2025</p>
+  </footer>
+</body>
+</html>
